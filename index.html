@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>To-Do List</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="app">
+<h1>To Do List</h1>
+
+
+<section class="controls">
+<input id="newTask" placeholder="Add a task and press Enter" />
+
+
+<div class="filters">
+<button data-filter="all" class="active">All</button>
+<button data-filter="active">Incomplete</button>
+<button data-filter="completed">Completed</button>
+</div>
+
+
+<div class="sort">
+<label>Sort:</label>
+<select id="sortSelect">
+<option value="new">Newest</option>
+<option value="az">A → Z</option>
+</select>
+</div>
+</section>
+
+
+<ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+
+<footer class="meta">Tasks saved in <code>localStorage</code></footer>
+</main>
+
+
+<script src="app.js"></script>
+</body>
+</html>
